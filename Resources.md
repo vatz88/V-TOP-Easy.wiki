@@ -6,7 +6,7 @@ If you are comfortable with JavaScript and basic HTML and CSS but new to develop
 
 ***
 
-The current extension use [Materialize CSS](materializecss.com) and [jQuery](jquery.com).
+The current extension use [Materialize CSS](http://materializecss.com/) and [jQuery](http://jquery.com/).
 If you are not familiar with either of the two then you may check out their corresponding links before going further.
 
 **Materialize CSS** is used for giving material style to VIT Student Login. <br>
