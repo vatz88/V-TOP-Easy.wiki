@@ -2,7 +2,7 @@
 
 ## Naming Folders and Files
 
-> The extension modifies the web pages on [VIT Student Login](http://vtop.vit.ac.in) upon its loading. You may see the currently [Supported Webpages](Supported Webpages) here.
+> The extension modifies the web pages on [VIT Student Login](http://vtop.vit.ac.in) upon its loading. You may see the currently [Supported Webpages](Supported-Webpages) here.
 
 The code files for each supported webpage is inside the folder named from its link. General format of the link _vtop.vit.ac.in/student/[folder_name].asp_
 Mostly all folders contain two file - a CSS and a JavaScript file. The CSS file is named as _Folder_Name_style.css_ and JavaScript file is named as _folder_name_script.css_.
