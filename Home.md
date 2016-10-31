@@ -13,8 +13,8 @@ Follow this [guide](https://developer.chrome.com/extensions/getstarted#unpacked)
 
 ## Contribute
 
-* If you are new to building Chrome extensions then check out the [Resources](Resources) to helpful yourself contribute towards this project.
+* If you are new to building Chrome extensions, then check out the [Resources](Resources) to helpful yourself contribute towards this project.
 
-* Also check out the [Project Structure](Project-Structure) before starting to contribute.
+* Check out the [Project Structure](Project-Structure) before starting to contribute.
 
-* Finally, send a pull requests to bug fixes or new features. Also feel free to [open an issue](https://github.com/VaTz88/V-TOP-Easy/issues).
+* Finally, send a pull requests to bug fixes or new features. Also, feel free to [open an issue](https://github.com/VaTz88/V-TOP-Easy/issues).
