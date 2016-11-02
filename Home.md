@@ -13,7 +13,7 @@ Follow this [guide](https://developer.chrome.com/extensions/getstarted#unpacked)
 
 ## Contribute
 
-* If you are new to building Chrome extensions, then check out the [Resources](Resources) to helpful yourself contribute towards this project.
+* If you are new to building Chrome extensions, then check out the [Resources](Resources) to help yourself contribute towards this project.
 
 * Check out the [Project Structure](Project-Structure) before starting to contribute.
 
